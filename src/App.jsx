@@ -1,16 +1,14 @@
+import Navbar from './components/Navbar'
+import Header from './components/Header'
+import List from './components/List'
+
 function App() {
+    const names = ['Giulia', 'Davide', 'Marco', 'Silvia']
     return (
         <>
-<h1 className="main-title">primo progetto React</h1>
-<label htmlFor="user-name" className="input-label">
-    Inserisci il nome:
-</label>
-
-<input
-    type="text"
-    id="user-name"
-    className="name-input"
-/>
+            <Navbar />
+            <Header />
+            <List names={names} />
         </>
     )
 }

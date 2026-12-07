@@ -111,23 +111,35 @@ code {
 }
 
 
-.main-title {
-    color: #aa3bff;
-}
 
-.input-label {
-    display: block;
-    width: fit-content;
-    margin: 0 auto 10px;
-}
-
-.name-input {
-    font-size: 20px;
-    padding: 10px;
-    width: 250px;
+/* //NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    background-color: #aa3bff;
     box-sizing: border-box;
-    display: block;
-    margin: 0 auto;
 }
 
+.nav-link {
+    font-weight: bold;
+}
 
+/* HEADER */
+.header {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* LISTA */
+ul {
+    display: table;
+    margin: 0 auto 40px;
+    text-align: left;
+}
