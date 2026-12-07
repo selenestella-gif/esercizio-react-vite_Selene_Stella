@@ -143,3 +143,48 @@ ul {
     margin: 0 auto 40px;
     text-align: left;
 }
+
+/* CARD */
+.card {
+    margin-top: 25px;
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 25px;
+    margin-top: 40px;
+}
+
+/* BOTTONI */
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#increment {
+    background-color: green;
+    color: white;
+}
+
+#decrement {
+    background-color: red;
+    color: white;
+}
+
+button[type="submit"] {
+    background-color: #aa3bff;
+    color: white;
+}
