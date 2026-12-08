@@ -1,11 +1,17 @@
-export default function List({ names }) {
+function List({ children }) {
     return (
         <ul>
-        {names.map((name) => {
-            return (
-                <li key={name}>{name}</li>
-            )
-        })}
+            {children}
         </ul>
     )
 }
+
+function Item({ children }) {
+    return (
+        <li>{children}</li>
+    )
+}
+
+List.Item = Item
+
+export default List

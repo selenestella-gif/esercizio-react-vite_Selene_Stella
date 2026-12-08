@@ -1,40 +1,38 @@
-import { useState } from 'react'
-function Form(){
-    const [name, setName] = useState('')
-    const [email, setEmail] = useState('')
-    const [submitted, setSubmitted] = useState(false)
-    const handleSubmit = (event) => {
-        event.preventDefault()
-        setSubmitted(true)
-    }
+function Form({ children, onSubmit }) {
     return (
-        <>
-        <form onSubmit={handleSubmit}>
-            <label>
-                Name:
-                <input type="text" 
-                value={name}
-                onChange={(event) => setName(event.target.value)}
-                />
-            </label>
-
-            <label>
-                Email:
-                <input type="email" 
-                value={email}
-                onChange={(event) => setEmail(event.target.value)}
-                />
-            </label>
-
-            <button type="submit">Submit</button>
-        </form>
-           {submitted && (
-            <div className="card">
-                <h2>{name}</h2>
-                <p>{email}</p>
-            </div>
-        )}
-    </>
-)
+        <form onSubmit={onSubmit}>{children}</form>
+    )
 }
+function Input({ label, type, value, onChange }) {
+    return (
+        <label>
+            {label}:
+            <input
+                type={type}
+                value={value}
+                onChange={onChange}
+            />
+        </label>
+    )
+}
+function Button({ children }) {
+    return (
+        <button type="submit">{children}</button>
+    )
+}
+function Card({ name, email, submitted }) {
+    if (!submitted) {
+        return null
+    }
+
+    return (
+        <div className="card">
+            <h2>{name}</h2>
+            <p>{email}</p>
+        </div>
+    )
+}
+Form.Input = Input
+Form.Button = Button
+Form.Card = Card
 export default Form
