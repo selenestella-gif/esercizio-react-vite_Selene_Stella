@@ -188,3 +188,20 @@ button[type="submit"] {
     background-color: #aa3bff;
     color: white;
 }
+
+.loading-data {
+    margin-top: 50px;
+}
+
+.loading-data h2 {
+    font-weight: bold;
+}
+
+.load-button {
+    display: inline-block;
+    width: auto;
+    padding: 8px 18px;
+    margin-top: 15px;
+    background-color: #aa3bff;
+    color: white;
+}
